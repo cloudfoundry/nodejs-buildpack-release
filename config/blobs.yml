@@ -1,8 +1,8 @@
-nodejs-buildpack/nodejs_buildpack-cflinuxfs4-v1.9.9.zip:
-  size: 5996050
-  object_id: cea10e83-3d69-4d20-79e7-127702972625
-  sha: sha256:47e21adeebcd32ef45e1cba52b7418a83946762ebadd4f663d64399bcc3dde4a
-nodejs-buildpack/nodejs_buildpack-cflinuxfs5-v1.9.9.zip:
-  size: 5996254
-  object_id: 00458a5e-fc8a-4902-6629-8eccd9e8e6a5
-  sha: sha256:e1f14a57cdf0d0215c30e630e1260567e35de2437e5828533d1f60b414e1625c
+nodejs-buildpack/nodejs_buildpack-cflinuxfs4-v1.9.10.zip:
+  size: 5996444
+  object_id: ee5a73ee-4afe-4d6f-6a67-141e9501935d
+  sha: sha256:7f4422a9be9481df2b2a54786333db1d2fa2751849a9b1fd0800a6f5a049ee55
+nodejs-buildpack/nodejs_buildpack-cflinuxfs5-v1.9.10.zip:
+  size: 5996555
+  object_id: 956a3bb4-82cf-4818-6461-c6623f2b6a15
+  sha: sha256:173cfab6d88c84b23eb71e8a7ab0ca580ec44092326d821ef7fae9086511ffaa
